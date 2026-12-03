@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bolo Demo Hackathon 2026 · Team Registration (sample page)</title>
+  <meta name="description" content="Sample hackathon registration page used to demo Bolo, a voice agent that fills forms over a phone call. Not a real event.">
+  <style>
+    :root {
+      --bg: #fffaf3; --ink: #1c1917; --muted: #57534e; --line: #e7e5e4;
+      --accent: #f97316; --accent-ink: #9a3412; --card: #ffffff; --note: #fef3c7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+    .demo-banner {
+      background: var(--note); border-bottom: 1px solid #fcd34d;
+      font-size: 14px; text-align: center; padding: 8px 16px;
+    }
+    header { padding: 56px 0 32px; }
+    .eyebrow { color: var(--accent-ink); font-weight: 600; font-size: 14px; letter-spacing: .04em; text-transform: uppercase; margin: 0 0 8px; }
+    h1 { font-size: clamp(32px, 6vw, 46px); line-height: 1.1; margin: 0 0 16px; }
+    .lede { font-size: 19px; color: var(--muted); margin: 0 0 28px; }
+    .cta {
+      display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
+      font-weight: 600; padding: 12px 22px; border-radius: 10px;
+    }
+    .cta:hover, .cta:focus-visible { background: var(--accent-ink); }
+    .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 32px 0 0; padding: 0; list-style: none; }
+    .facts li { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+    .facts b { display: block; font-size: 13px; color: var(--muted); font-weight: 500; }
+    main section { border-top: 1px solid var(--line); padding: 28px 0; }
+    h2 { font-size: 22px; margin: 0 0 10px; }
+    p { margin: 0 0 12px; }
+    ul.plain { margin: 0 0 12px; padding-left: 20px; }
+    table { border-collapse: collapse; width: 100%; font-size: 16px; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { color: var(--muted); font-weight: 500; white-space: nowrap; }
+    dt { font-weight: 600; margin-top: 14px; }
+    dd { margin: 4px 0 0; color: var(--muted); }
+    footer { border-top: 1px solid var(--line); padding: 24px 0 48px; color: var(--muted); font-size: 14px; }
+    a { color: var(--accent-ink); }
+  </style>
+</head>
+<body>
+  <div class="demo-banner" role="note">
+    Demo page with sample details. This is not a real event; it exists to show how Bolo reads an organisation's website.
+  </div>
+
+  <div class="wrap">
+    <header>
+      <p class="eyebrow">Bolo Demo Org presents</p>
+      <h1>Bolo Demo Hackathon 2026</h1>
+      <p class="lede">A 36-hour build sprint on voice-first tools for people who use feature phones. Register your team in two minutes, or register by phone call with Bolo.</p>
+      <a class="cta" href="https://tally.so/r/Vp5DzJ">Register your team</a>
+      <ul class="facts">
+        <li><b>Dates</b>23–24 January 2027</li>
+        <li><b>Venue</b>Bengaluru, in person</li>
+        <li><b>Team size</b>2 to 4 people</li>
+        <li><b>Registration fee</b>Free</li>
+        <li><b>Deadline</b>15 January 2027</li>
+      </ul>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>About the hackathon</h2>
+        <p>Bolo Demo Hackathon 2026 is a 36-hour, in-person hackathon for students and early-career builders. The theme is "Voice is the interface": build something a person can use with only a basic phone and their own language.</p>
+        <p>Teams build from scratch over the weekend and demo to a panel of judges on Sunday evening.</p>
+      </section>
+
+      <section id="dates-and-timing">
+        <h2>Dates and timing</h2>
+        <p>The hackathon runs from Saturday 23 January 2027, 9:00 AM to Sunday 24 January 2027, 9:00 PM (IST).</p>
+        <table>
+          <tr><th>Sat 23 Jan, 9:00 AM</th><td>Check-in and breakfast</td></tr>
+          <tr><th>Sat 23 Jan, 10:00 AM</th><td>Opening talk, hacking starts</td></tr>
+          <tr><th>Sat 23 Jan, 8:00 PM</th><td>Mentor round 1</td></tr>
+          <tr><th>Sun 24 Jan, 10:00 AM</th><td>Mentor round 2</td></tr>
+          <tr><th>Sun 24 Jan, 4:00 PM</th><td>Hacking ends, submissions close</td></tr>
+          <tr><th>Sun 24 Jan, 5:00 PM</th><td>Demos and judging</td></tr>
+          <tr><th>Sun 24 Jan, 8:00 PM</th><td>Results and prizes</td></tr>
+        </table>
+      </section>
+
+      <section id="venue">
+        <h2>Venue and location</h2>
+        <p>The venue is the Bolo Demo Hall, 12 Sample Road, Koramangala, Bengaluru 560034 (sample address). The nearest metro station is a 10-minute walk away. Food, Wi-Fi and a sleeping area are provided for the full 36 hours.</p>
+      </section>
+
+      <section id="registration-fee">
+        <h2>Registration fee</h2>
+        <p>Registration is free. There is no fee to take part, and meals during the event are included at no cost.</p>
+      </section>
+
+      <section id="eligibility">
+        <h2>Who can apply (eligibility)</h2>
+        <ul class="plain">
+          <li>Students in college or university, and working professionals with up to 3 years of experience.</li>
+          <li>Participants must be 18 years or older on 23 January 2027.</li>
+          <li>Anyone in India can apply. Travel is at your own cost.</li>
+          <li>No prior hackathon experience is needed.</li>
+        </ul>
+      </section>
+
+      <section id="team-size">
+        <h2>Team size</h2>
+        <p>Teams have 2 to 4 members. Every team needs one team leader, who fills in the registration and is our main contact. If you do not have a team, register alone and we will help you find teammates on the first morning.</p>
+      </section>
+
+      <section id="how-to-register">
+        <h2>How to register</h2>
+        <p>Registration takes about two minutes. The team leader fills in the <a href="https://tally.so/r/Vp5DzJ">registration form</a> with:</p>
+        <ul class="plain">
+          <li>Team name</li>
+          <li>Team leader's full name</li>
+          <li>Team leader's mobile number</li>
+          <li>College or company, city, and team members' names</li>
+        </ul>
+        <p>You can also register by phone: call the Bolo line and the voice agent asks each question in Hindi, Hinglish, Tamil, Telugu, Kannada, Malayalam or English, then fills in the same form for you.</p>
+        <p>The last date to register is 15 January 2027. Selected teams get an SMS confirmation by 18 January 2027.</p>
+      </section>
+
+      <section id="documents">
+        <h2>Documents to bring</h2>
+        <ul class="plain">
+          <li>A government photo ID (Aadhaar, PAN, driving licence or passport). Show it at check-in.</li>
+          <li>Your college or company ID card.</li>
+          <li>A laptop and charger. Bring an extension board if you can.</li>
+        </ul>
+      </section>
+
+      <section id="prizes">
+        <h2>Prizes</h2>
+        <table>
+          <tr><th>First prize</th><td>Rs 50,000</td></tr>
+          <tr><th>Second prize</th><td>Rs 30,000</td></tr>
+          <tr><th>Third prize</th><td>Rs 15,000</td></tr>
+          <tr><th>Best regional-language build</th><td>Rs 10,000</td></tr>
+        </table>
+        <p>Every participant gets a certificate of participation.</p>
+      </section>
+
+      <section id="tracks">
+        <h2>Tracks and themes</h2>
+        <ul class="plain">
+          <li><strong>Voice is the interface:</strong> phone-call and IVR tools for people without smartphones.</li>
+          <li><strong>Forms for everyone:</strong> make job, scheme and admission applications easier to fill.</li>
+          <li><strong>Local languages:</strong> tools that work in Indian languages first.</li>
+        </ul>
+      </section>
+
+      <section id="rules">
+        <h2>Rules</h2>
+        <ul class="plain">
+          <li>All code must be written during the hackathon. Open-source libraries and APIs are allowed.</li>
+          <li>Each team gets 5 minutes to demo and 2 minutes for questions.</li>
+          <li>Judging is on usefulness, working demo, and how well it serves people with basic phones.</li>
+          <li>Be kind. Our code of conduct applies to everyone at the venue.</li>
+        </ul>
+      </section>
+
+      <section id="faq">
+        <h2>Frequently asked questions</h2>
+        <dl>
+          <dt>Is there any fee?</dt>
+          <dd>No. Registration is free and meals are included.</dd>
+          <dt>Can I join without a team?</dt>
+          <dd>Yes. Register alone and we will match you with a team on day one.</dd>
+          <dt>Is accommodation provided?</dt>
+          <dd>There is a sleeping area at the venue on Saturday night. Hotels and travel are not covered.</dd>
+          <dt>Can first-year students apply?</dt>
+          <dd>Yes, any student aged 18 or older can apply.</dd>
+          <dt>Will I get a certificate?</dt>
+          <dd>Yes, every participant who attends both days gets a certificate.</dd>
+        </dl>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>Questions about the hackathon? Write to hello@example.com (sample address) or call the organiser on +91 00000 00000 (sample number), 10:00 AM to 6:00 PM, Monday to Friday.</p>
+      </section>
+    </main>
+
+    <footer>
+      Bolo Demo Org · Sample page for the Bolo voice-agent demo (Homingo Hack Days 2026). All names, dates, addresses, prizes and numbers on this page are placeholders.
+    </footer>
+  </div>
+</body>
+</html>
